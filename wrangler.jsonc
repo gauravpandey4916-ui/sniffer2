@@ -1,0 +1,8 @@
+{
+  "name": "sniffer-bot",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "browser": { "binding": "MYBROWSER" },
+  "keep_vars": true
+}
