@@ -1,0 +1,11 @@
+{
+  "name": "sniffer-bot",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "browser": { "binding": "MYBROWSER" },
+  "kv_namespaces": [
+    { "binding": "TOKEN_KV", "id": "REPLACE_WITH_YOUR_KV_ID" }
+  ],
+  "keep_vars": true
+}
