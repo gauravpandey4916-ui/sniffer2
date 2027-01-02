@@ -1,6 +1,0 @@
-{
-  "name": "sniffer-bot",
-  "private": true,
-  "dependencies": { "@cloudflare/puppeteer": "^1.0.0" },
-  "devDependencies": { "wrangler": "^4.0.0" }
-}
