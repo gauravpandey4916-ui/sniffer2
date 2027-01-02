@@ -5,7 +5,8 @@
   "compatibility_flags": ["nodejs_compat"],
   "browser": { "binding": "MYBROWSER" },
   "kv_namespaces": [
-  { "binding": "TOKEN_KV", "id": "d29d7472388e40c6b90bd6ade0089f6c" }
-]
+    { "binding": "TOKEN_KV", "id": "d29d7472388e40c6b90bd6ade0089f6c" }
+  ],
   "keep_vars": true
 }
+
